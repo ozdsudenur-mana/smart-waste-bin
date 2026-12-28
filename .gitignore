@@ -1,0 +1,6 @@
+# Secret: API key
+.env
+.env.*
+
+__pycache__/
+.claude/
